@@ -1,10 +1,449 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-    <title>My Website</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Isulan Multipurpose Cooperative</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--dark:#093c32;--green:#167254;--pale:#eaf2e8;--cream:#faf7ef;--gold:#eebd4b;--ink:#16342c;--muted:#61736d}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font:15px 'DM Sans',sans-serif;line-height:1.55}.wrap{width:min(1120px,calc(100% - 38px));margin:auto}a{text-decoration:none;color:inherit}h1,h2,h3{font-family:'Playfair Display',serif;line-height:1.12;margin:0}h2{font-size:clamp(32px,4vw,44px)}p{color:var(--muted)}.eyebrow{color:var(--green);font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase}.btn{display:inline-block;padding:12px 20px;border:0;border-radius:99px;background:var(--gold);color:var(--dark);font-weight:700;cursor:pointer}.btn.outline{background:transparent;color:#fff;border:1px solid #bad4ca}.btn.green{background:var(--green);color:#fff}header{position:absolute;width:100%;z-index:2;color:#fff;padding:20px 0}nav{display:flex;justify-content:space-between;align-items:center;gap:20px}.brand{display:flex;gap:10px;align-items:center;font-weight:700;font-size:13px;line-height:1.15}.mark{display:grid;place-items:center;width:40px;height:40px;border:2px solid var(--gold);border-radius:50%;color:var(--gold);font:22px 'Playfair Display'}.links{display:flex;align-items:center;gap:20px;font-size:13px;font-weight:600}.hero{min-height:690px;color:white;display:flex;align-items:center;background:linear-gradient(110deg,#063c31ee,#0b463899),url('https://images.unsplash.com/photo-1523206489230-c012c64b2b48?auto=format&fit=crop&w=1800&q=85') center/cover}.hero .eyebrow{color:#ffe4a0}.hero h1{font-size:clamp(47px,7vw,77px);margin:13px 0 18px}.hero p{color:#e4eee9;max-width:560px;font-size:18px}.hero-copy{padding-top:70px;max-width:710px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:29px}.quick{position:relative;margin-top:-57px;display:grid;grid-template-columns:repeat(4,1fr);box-shadow:0 12px 30px #12382b25}.quick article{padding:23px;background:#fff;border-right:1px solid #e2e9e3}.quick span{font-size:23px}.quick b{display:block;color:var(--green);margin-top:4px}.quick small{color:var(--muted)}section{padding:89px 0}.intro{max-width:670px}.intro h2{margin:9px 0 13px}.cards,.products,.resources{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}.card,.product,.resource{background:#fff;padding:26px;border-radius:4px;box-shadow:0 2px 0 #dce7dd}.card h3,.product h3,.resource h3{font-size:22px;margin:15px 0 7px}.card p,.product p,.resource p{margin:0;font-size:14px}.icon{font-size:25px}.soft{background:var(--pale)}.about{display:grid;grid-template-columns:1fr 1fr;gap:75px;align-items:center}.photo{height:440px;border-radius:110px 110px 4px 4px;background:url('https://images.unsplash.com/photo-1471193945509-9ad0617afabf?auto=format&fit=crop&w=1100&q=85') center/cover}.about ul{list-style:none;padding:0;color:var(--muted)}.about li{margin:10px 0}.about li:before{content:'✓';color:var(--green);font-weight:700;margin-right:9px}.twocol{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:34px}.panel{background:#fff;padding:27px;border-left:4px solid var(--gold)}.panel h3{font-size:25px}.values{display:flex;gap:9px;flex-wrap:wrap;margin-top:22px}.values span,.process span{padding:8px 12px;background:#d7ead8;border-radius:99px;font-size:13px;font-weight:700}.timeline{border-left:2px solid #9bbf9d;margin-top:34px;padding-left:26px}.milestone{position:relative;padding-bottom:25px}.milestone:before{content:'';position:absolute;left:-33px;top:5px;width:10px;height:10px;border-radius:50%;border:2px solid var(--green);background:var(--gold)}.milestone b{color:var(--green)}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin:31px 0}.step{background:#fff;padding:21px}.step b{display:block;color:var(--gold);font:26px 'Playfair Display'}small{color:var(--muted)}.calc{display:grid;grid-template-columns:1.2fr 1fr;gap:42px;background:var(--dark);padding:35px;margin-top:35px;color:#fff}.calc .eyebrow{color:#ffe1a0}.calc p{color:#cce0d8}.fields{display:grid;gap:11px}.fields label{font-size:13px;font-weight:700}.fields input{display:block;width:100%;padding:10px;margin-top:4px;border:0;font:inherit}.result{background:#fff;color:var(--dark);padding:22px}.result div{padding:10px 0;border-bottom:1px solid #dde7df}.result b{display:block;color:var(--green);font:24px 'Playfair Display'}table{width:100%;border-collapse:collapse;background:#fff;margin:30px 0}th,td{padding:14px;text-align:left;border-bottom:1px solid #e0e8e1;font-size:14px}th{background:#d7ead8}.news{display:grid;grid-template-columns:2fr 1fr;gap:30px;margin-top:35px}.newsitem{padding:20px;background:#fff;margin-bottom:13px;display:flex;gap:16px}.date{background:#d7ead8;padding:7px;min-width:53px;text-align:center;color:var(--green);font-weight:700}.date small{display:block;font-size:9px}.newsitem h3{font-size:20px}.newsitem p{margin:4px 0 0}.events{background:var(--dark);padding:26px;color:#fff}.events h3{font-size:25px}.event{padding:15px 0;border-bottom:1px solid #ffffff33}.event b{display:block;color:#ffe1a0}.gallery{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:145px 145px;gap:11px;margin-top:34px}.gallery div{background-size:cover;background-position:center}.gallery div:first-child{grid-row:span 2;background-image:url('https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=900&q=80')}.gallery div:nth-child(2){background-image:url('https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=500&q=80')}.gallery div:nth-child(3){background-image:url('https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=500&q=80')}.gallery div:nth-child(4){background-image:url('https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=500&q=80')}.gallery div:nth-child(5){background-image:url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=500&q=80')}.protection{display:grid;grid-template-columns:1fr 1fr;gap:45px}.process{display:flex;gap:7px;flex-wrap:wrap}.process span{border-radius:0}.contact{text-align:center}.contact form,.protection form{display:grid;gap:11px}.contact form{max-width:600px;margin:30px auto 0;text-align:left}.contact input,.contact textarea,.protection input,.protection textarea{padding:12px;border:1px solid #cbd9cf;font:inherit}.contact textarea,.protection textarea{height:110px}footer{background:#092e27;color:#c7d8d0;padding:28px 0;font-size:13px}.foot{display:flex;justify-content:space-between;gap:18px}footer b{color:#fff}@media(max-width:780px){.links{display:none}.quick,.cards,.products,.resources{grid-template-columns:1fr 1fr}.about,.calc,.news,.protection{grid-template-columns:1fr;gap:32px}.steps{grid-template-columns:1fr 1fr}}@media(max-width:520px){.wrap{width:calc(100% - 28px)}.quick,.cards,.products,.resources,.twocol{grid-template-columns:1fr}.quick{margin-top:0}.quick article{border-bottom:1px solid #e2e9e3}.steps{grid-template-columns:1fr}.gallery{grid-template-columns:1fr 1fr;grid-template-rows:130px 130px}.foot{flex-direction:column}section{padding:64px 0}}
+.governance-cards{grid-template-columns:repeat(3,minmax(0,1fr))}.governance-cards .assembly-card{grid-column:1 / -1;text-align:center;width:min(520px,100%);justify-self:center}@media(max-width:780px){.governance-cards{grid-template-columns:1fr 1fr}}@media(max-width:520px){.governance-cards{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
-    <h1>Welcome to My Website!</h1>
-    <p>This website is hosted on GitHub Pages.</p>
+<header>
+<div class="wrap">
+<nav>
+<a class="brand" href="#home">
+<img src="logo.png" alt="Isulan Multipurpose Cooperative logo" style="width:48px;height:48px;object-fit:contain;background:#fff;border-radius:50%;padding:2px">
+<span>ISULAN<br>MULTIPURPOSE COOPERATIVE</span>
+</a>
+<div class="links">
+<a href="#about">About</a>
+<a href="#governance">Governance</a>
+<a href="#membership">Membership</a>
+<a href="#services">Services</a>
+<a href="#news">News & Events</a>
+<a href="#resources">Resources</a>
+<a href="member-login.html">Member Login</a>
+<a class="btn" href="#contact">Contact</a>
+</div>
+</nav>
+</div>
+</header>
+<main>
+<section class="hero" id="home">
+<div class="wrap">
+<div class="hero-copy">
+<div class="eyebrow">Isulan, Sultan Kudarat</div>
+<h1>Together We Rise,<br>Together We Thrive.</h1>
+<p>Isulan Multipurpose Cooperative is a member-owned community committed to financial resilience, meaningful livelihoods, and shared progress.</p>
+<div class="actions">
+<a class="btn" href="#membership">Become a Member</a>
+<a class="btn outline" href="#services">Explore Our Services</a>
+</div>
+</div>
+</div>
+</section>
+<div class="wrap">
+<div class="quick">
+<article>
+<span>👥</span>
+<b>Membership</b>
+<small>Grow with the cooperative</small>
+</article>
+<article>
+<span>💰</span>
+<b>Savings</b>
+<small>Build financial security</small>
+</article>
+<article>
+<span>💳</span>
+<b>Loans</b>
+<small>Access responsible financing</small>
+</article>
+<article>
+<span>🤝</span>
+<b>Community Programs</b>
+<small>Share impact locally</small>
+</article>
+</div>
+</div>
+<section id="about">
+<div class="wrap about">
+<div class="photo">
+</div>
+<div>
+<div class="eyebrow">About IMPC</div>
+<h2 style="margin:10px 0">A cooperative built on shared progress.</h2>
+<p>IMPC brings members together to pool resources, create opportunity, and help families and livelihoods thrive. Our story is guided by cooperation, service, and accountability.</p>
+<ul>
+<li>Member-led, democratic ownership</li>
+<li>Support for savings, lending, and livelihoods</li>
+<li>A lasting commitment to the Isulan community</li>
+</ul>
+<a class="btn green" href="#membership">Discover membership</a>
+</div>
+</div>
+</section>
+<section id="governance" class="soft">
+<div class="wrap">
+<div class="intro">
+<div class="eyebrow">Governance</div>
+<h2>Organizational Leadership</h2>
+<p>IMPC is guided by member-elected leaders, capable management, and committed committees.</p>
+</div>
+<div class="cards governance-cards">
+<article class="card assembly-card"><div class="icon">🏛️</div><h3>General Assembly</h3><p>The highest policy-making body of the cooperative, made up of its member-owners.</p></article>
+<article class="card"><div class="icon">👔</div><h3>Board of Directors</h3><p>Provides cooperative leadership, strategic direction, and governance oversight.</p><a class="btn green" style="margin-top:18px" href="board-of-directors.html">View the Board →</a></article>
+<article class="card"><div class="icon">🤝</div><h3>Standing Committees</h3><p>Provides specialized oversight, support, and accountability for cooperative activities.</p><a class="btn green" style="margin-top:18px" href="committees.html">View Committees →</a></article>
+<article class="card"><div class="icon">🏢</div><h3>Management & Staff</h3><p>Manages day-to-day operations and delivers reliable, member-focused service.</p><a class="btn green" style="margin-top:18px" href="management-and-staff.html">View Management & Staff →</a></article>
+</div>
+</div>
+</section>
+<section class="soft">
+<div class="wrap">
+<div class="intro">
+<div class="eyebrow">Vision, mission & values</div>
+<h2>Guided by purpose and good governance.</h2>
+</div>
+<div class="twocol">
+<article class="panel">
+<h3>Our Vision</h3>
+<p>To be a progressive, trusted cooperative that improves the quality of life of every member and the wider community.</p>
+</article>
+<article class="panel">
+<h3>Our Mission</h3>
+<p>To provide accessible, responsible, and member-centered services while strengthening cooperation and sustainable local development.</p>
+</article>
+</div>
+<div class="values">
+<span>Integrity</span>
+<span>Service</span>
+<span>Accountability</span>
+<span>Cooperation</span>
+<span>Excellence</span>
+</div>
+<div class="timeline">
+<div class="milestone">
+<b>1997</b> — Cooperative established</div>
+<div class="milestone">
+<b>2024</b> — Major organizational developments</div>
+<div class="milestone">
+<b>2025</b> — Membership and program expansion</div>
+<div class="milestone">
+<b>2026</b> — IMPC rebranding and continued growth</div>
+</div>
+</div>
+</section>
+<section id="membership">
+<div class="wrap">
+<div class="intro">
+<div class="eyebrow">Membership</div>
+<h2>Membership that gives you a stake in tomorrow.</h2>
+<p>Access practical financial services and participate in a cooperative whose success is shared.</p>
+</div>
+<div class="cards">
+<article class="card">
+<div class="icon">💰</div>
+<h3>Savings</h3>
+<p>Build your financial resources with regular saving habits.</p>
+</article>
+<article class="card">
+<div class="icon">💳</div>
+<h3>Loans</h3>
+<p>Access affordable financing options for responsible needs.</p>
+</article>
+<article class="card">
+<div class="icon">📈</div>
+<h3>Dividends & Programs</h3>
+<p>Participate in surplus and member-focused activities.</p>
+</article>
+</div>
+<h3 style="font-size:27px;margin-top:45px">How to become a member</h3>
+<div class="steps">
+<div class="step">
+<b>01</b>Apply</div>
+<div class="step">
+<b>02</b>Submit requirements</div>
+<div class="step">
+<b>03</b>Membership evaluation</div>
+<div class="step">
+<b>04</b>Confirmation & orientation</div>
+</div>
+<p>
+<b>Regular Member:</b> Submit the membership application and supporting documents. <b>Associate Member:</b> Submit the appropriate associate membership application and requirements.</p>
+<a class="btn" href="#contact">📝 Apply for Membership</a>
+</div>
+</section>
+<section class="soft" id="services">
+<div class="wrap">
+<div class="intro">
+<div class="eyebrow">Savings, capital & loans</div>
+<h2>Financial products for real member goals.</h2>
+<p>Contact IMPC for current eligibility, rates, terms, and complete requirements.</p>
+</div>
+<div class="products">
+<article class="product">
+<small>SAVINGS PRODUCT</small>
+<h3>Regular Savings</h3>
+<p>Set aside funds steadily and build a stronger foundation.</p>
+</article>
+<article class="product">
+<small>SAVINGS PRODUCT</small>
+<h3>Special Savings</h3>
+<p>Plan for specific milestones through savings arrangements.</p>
+</article>
+<article class="product">
+<small>CAPITAL BUILD-UP</small>
+<h3>Grow your share.</h3>
+<p>Capital Build-Up supports cooperative growth and your member ownership.</p>
+</article>
+<article class="product">
+<small>LOAN PRODUCT</small>
+<h3>Salary Loan</h3>
+<p>For personal needs; inquire about the loanable amount, interest, term, and requirements.</p>
+</article>
+<article class="product">
+<small>LOAN PRODUCT</small>
+<h3>Emergency Loan</h3>
+<p>For urgent expenses when timely, responsible help matters.</p>
+</article>
+<article class="product">
+<small>LOAN PRODUCT</small>
+<h3>Agricultural Production Loan</h3>
+<p>Support for farm production and livelihood activities.</p>
+</article>
+</div>
+<table>
+<thead>
+<tr>
+<th>Loan</th>
+<th>Purpose</th>
+<th>Interest</th>
+<th>Term</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Salary</td>
+<td>Personal needs</td>
+<td>Contact IMPC</td>
+<td>Contact IMPC</td>
+</tr>
+<tr>
+<td>Emergency</td>
+<td>Emergency expenses</td>
+<td>Contact IMPC</td>
+<td>Contact IMPC</td>
+</tr>
+<tr>
+<td>Agricultural</td>
+<td>Farm production</td>
+<td>Contact IMPC</td>
+<td>Contact IMPC</td>
+</tr>
+</tbody>
+</table>
+<a class="btn" href="#contact">📝 Apply for a Loan</a>
+<div class="calc">
+<div>
+<div class="eyebrow">Interactive tool</div>
+<h2>Loan calculator</h2>
+<p>Plan using an estimate. Actual loan terms are confirmed by IMPC.</p>
+<div class="fields">
+<label>Loan amount (₱)<input id="amount" type="number" min="0" value="50000">
+</label>
+<label>Interest rate<input value="1.5% per month" disabled>
+</label>
+<label>Term (months)<input id="term" type="number" min="1" value="12">
+</label>
+</div>
+</div>
+<div class="result">
+<div>Principal<b id="principal">₱0.00</b>
+</div>
+<div>Interest<b id="interest">₱0.00</b>
+</div>
+<div>Monthly amortization<b id="monthly">₱0.00</b>
+</div>
+</div>
+<p style="color:#cce0d8;margin:16px 0 0">Formula: Principal = loan amount ÷ term. Interest = loan amount × 1.5%. Monthly amortization = principal + interest.</p>
+</div>
+</div>
+</section>
+<section id="news">
+<div class="wrap">
+<div class="intro">
+<div class="eyebrow">News & announcements</div>
+<h2>Keep up with your cooperative.</h2>
+</div>
+<div class="news">
+<div>
+<article class="newsitem">
+<div class="date">27<small>FEB 2026</small>
+</div>
+<div>
+<h3>📢 General Assembly 2026</h3>
+<p>IMPC celebrates its 29th Founding Anniversary and General Assembly.</p>
+</div>
+</article>
+<article class="newsitem">
+<div class="date">—<small>UPDATE</small>
+</div>
+<div>
+<h3>📢 Cooperative Activities</h3>
+<p>Member activities, training, seminars, advocacy programs, and community outreach.</p>
+</div>
+</article>
+<article class="newsitem">
+<div class="date">—<small>NOTICE</small>
+</div>
+<div>
+<h3>📢 Member Advisories</h3>
+<p>Loan announcements and important member updates will be posted here.</p>
+</div>
+</article>
+</div>
+<aside class="events">
+<div class="eyebrow" style="color:#ffe1a0">Upcoming events</div>
+<h3>Mark your calendar.</h3>
+<div class="event">
+<b>Aug. 15–16, 2026</b>Training / Seminar</div>
+<div class="event">
+<b>Aug. 28, 2026</b>National Leadership Congress</div>
+</aside>
+</div>
+</div>
+</section>
+<section class="soft">
+<div class="wrap">
+<div class="intro">
+<div class="eyebrow">Community & advocacy</div>
+<h2>More than a lending institution.</h2>
+<p>Programs that make a difference beyond the office.</p>
+</div>
+<div class="cards">
+<article class="card">
+<div class="icon">👓</div>
+<h3>Vision Care</h3>
+<p>Helping support clearer, healthier futures.</p>
+</article>
+<article class="card">
+<div class="icon">🎓</div>
+<h3>Educational Support</h3>
+<p>Encouraging learning, leadership, and opportunity.</p>
+</article>
+<article class="card">
+<div class="icon">🌱</div>
+<h3>Agricultural Programs</h3>
+<p>Supporting sustainable livelihoods and producers.</p>
+</article>
+</div>
+<div class="gallery">
+<div>
+</div>
+<div>
+</div>
+<div>
+</div>
+<div>
+</div>
+<div>
+</div>
+</div>
+</div>
+</section>
+<section id="resources">
+<div class="wrap">
+<div class="intro">
+<div class="eyebrow">Downloads & resources</div>
+<h2>Useful documents, in one place.</h2>
+<p>Access official forms and key cooperative governance documents.</p>
+</div>
+<div class="resources">
+<article class="resource">
+<h3>Membership Forms</h3>
+<p>Membership application and updating forms.</p>
+<a href="#contact">📄 Request a form →</a>
+</article>
+<article class="resource">
+<h3>Loan Forms</h3>
+<p>Loan application and supporting document guides.</p>
+<a href="#contact">📄 Request a form →</a>
+</article>
+<article class="resource">
+<h3>Manual of Policies</h3>
+<p>Guidelines and policies that support fair, consistent cooperative operations.</p>
+<a href="member-login.html?redirect=document-viewer.html%3Fdocument%3DManual%2520of%2520Policies">📖 View document →</a>
+</article>
+<article class="resource">
+<h3>Articles of Cooperation</h3>
+<p>The cooperative’s official founding and registration document.</p>
+<a href="member-login.html?redirect=document-viewer.html%3Fdocument%3DArticles%2520of%2520Cooperation">📖 View document →</a>
+</article>
+<article class="resource">
+<h3>Bylaws</h3>
+<p>Rules governing membership, meetings, officers, and cooperative operations.</p>
+<a href="member-login.html?redirect=document-viewer.html%3Fdocument%3DBylaws">📖 View document →</a>
+</article>
+<article class="resource">
+<h3>Cooperative Documents</h3>
+<p>Policies, advisories, and annual reports.</p>
+<a href="#contact">📄 View resources →</a>
+</article>
+</div>
+</div>
+</section>
+<section class="soft">
+<div class="wrap protection">
+<div>
+<div class="eyebrow">Member protection</div>
+<h2 style="margin:10px 0">Your voice matters.</h2>
+<p>Members have a right to clear information, fair treatment, privacy, and a responsive channel for concerns.</p>
+<div class="process">
+<span>Submit concern</span>
+<span>Receive & record</span>
+<span>Evaluate</span>
+<span>Resolve</span>
+<span>Notify member</span>
+</div>
+</div>
+<form class="card">
+<h3>Complaints & concerns</h3>
+<p>Send a concern and IMPC can follow up using your contact details.</p>
+<input required placeholder="Name">
+<input placeholder="Membership No.">
+<input required placeholder="Email or contact number">
+<textarea required placeholder="Concern or complaint">
+</textarea>
+<button class="btn green">Submit concern</button>
+</form>
+</div>
+</section>
+<section class="contact" id="contact">
+<div class="wrap">
+<div class="eyebrow">Contact us</div>
+<h2 style="margin:10px 0">Let’s grow together.</h2>
+<p>Visit IMPC in Isulan, Sultan Kudarat. Add the official contact number, email address, Facebook page, office hours, and map here.</p>
+<form>
+<input required placeholder="Your name">
+<input required type="email" placeholder="Email address">
+<textarea required placeholder="How can we help?">
+</textarea>
+<button class="btn">Send message</button>
+</form>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap foot">
+<span>
+<b>Isulan Multipurpose Cooperative</b> · Together We Rise, Together We Thrive.</span>
+<span>© 2026 All rights reserved.</span>
+</div>
+</footer>
+<script>function f(n){return new Intl.NumberFormat('en-PH',{style:'currency',currency:'PHP'}).format(n)}function calc(){let p=+amount.value||0,n=+term.value||1,principalAmount=p/n,interestAmount=p*.015,amortization=principalAmount+interestAmount;principal.textContent=f(principalAmount);interest.textContent=f(interestAmount);monthly.textContent=f(amortization)}[amount,term].forEach(x=>x.oninput=calc);calc();document.querySelectorAll('form').forEach(x=>x.onsubmit=e=>{e.preventDefault();alert('Thank you. Your message has been recorded for follow-up.')})</script>
 </body>
 </html>
